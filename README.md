@@ -6,7 +6,7 @@
 
 <br />
 
-<h1>🛒 বাজার দর | BazarDor</h1>
+<h1>বাজার দর | BazarDor</h1>
 
 <p>
   <a href="https://assignment-seven-sigma-ten.vercel.app/"><img src="https://img.shields.io/badge/Live_Site-088542?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit BazarDor" height="32" /></a>
@@ -154,6 +154,11 @@ older than current market prices. The bundled numeral font carries its own
 **Good to know:** The live site runs on free hosting tiers. If nobody has used it for a few
 minutes, the free database goes to sleep and the first sign in or sign up can take a couple
 of seconds longer. It wakes up by itself and works normally right after, and no data is lost.
+
+## License
+
+The source code is released under the [MIT License](LICENSE). Copyright (c) 2026 Samaun Rezvi. The bundled numeral
+font stays under its own [SIL Open Font License](./public/fonts/OFL-noto-sans-bengali.txt).
 
 <br />
 
